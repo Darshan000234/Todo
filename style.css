@@ -1,37 +1,62 @@
 body {
-    font-family: Arial, sans-serif;
-    background: #f4f4f4;
+    margin: 0;
+    font-family: Arial;
+    background: #f4f6f9;
 }
 
-.container {
-    width: 300px;
-    margin: 100px auto;
-    background: white;
+header {
+    background: #1f2933;
+    color: white;
     padding: 20px;
     text-align: center;
-    border-radius: 8px;
 }
 
-input {
-    width: 80%;
-    padding: 5px;
+nav {
+    background: #3b82f6;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px;
 }
 
 button {
-    padding: 6px 10px;
-    margin-top: 10px;
-    cursor: pointer;
+    padding: 12px 25px;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
 }
 
-ul {
-    list-style: none;
-    padding: 0;
-}
-
-li {
-    background: #eee;
-    margin: 5px 0;
-    padding: 5px;
+.cards {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 150px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    background: #1f2933;
+    color: white;
+    text-align: center;
+    padding: 10px;
 }

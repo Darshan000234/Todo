@@ -1,15 +1,3 @@
-function addTask() {
-    let input = document.getElementById("taskInput");
-    let task = input.value;
-
-    if (task === "") {
-        alert("Please enter a task");
-        return;
-    }
-
-    let li = document.createElement("li");
-    li.innerHTML = `${task} <button onclick="this.parentElement.remove()">❌</button>`;
-
-    document.getElementById("taskList").appendChild(li);
-    input.value = "";
+function showMessage() {
+    document.getElementById("msg").innerHTML = "Website deployed successfully using GitHub Pages!";
 }
